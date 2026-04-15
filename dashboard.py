@@ -91,7 +91,7 @@ h1,h2,h3 { color:#e6edf3 !important; }
 # CONSTANTS
 # ─────────────────────────────────────────────────────────────────────────────
 WINDOW      = 300
-BATCH       = 12
+BATCH = np.random.randint(5, 10) 
 DELAY       = 2.5
 FEATURES    = ["bandwidth_usage", "latency", "request_rate", "error_rate"]
 DEPARTMENTS = ["Engineering", "Finance", "HR", "Admin", "Guest", "Security", "Sales"]
@@ -290,7 +290,7 @@ st.markdown(f"""
   <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px">
     <div>
       <div style="font-size:18px;font-weight:700;color:#e6edf3">
-        &#128737;&nbsp; NetGuard AI &mdash; Network Operations Center
+        &#128737;&nbsp; AI-Powered Network Monitoring & Self-Healing Simulation System
       </div>
       <div style="font-size:11px;color:#8b949e;font-family:JetBrains Mono;margin-top:3px">
         Tick #{st.session_state.tick} &nbsp;&bull;&nbsp; {len(fdf):,} records in window &nbsp;&bull;&nbsp;
